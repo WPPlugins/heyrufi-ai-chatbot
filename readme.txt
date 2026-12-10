@@ -2,9 +2,9 @@
 Contributors: heyrufi
 Tags: ai assistant, chatbot, voice assistant, lead generation, ki
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -40,6 +40,9 @@ Data processing agreement (AVV): https://heyrufi.app/avv
 2. Go to Settings → HeyRufi AI Chatbot and click "Connect HeyRufi – 30 days free".
 3. Sign in, confirm the terms – you are sent back automatically and HeyRufi is active.
 
+= Set up by your web agency? =
+Your agency gives you a HeyRufi ID. Paste it into the HeyRufi ID field and click Save – no account needed.
+
 == Frequently Asked Questions ==
 
 = What does it cost? =
@@ -52,6 +55,12 @@ German, Ukrainian, Russian and English. The window opens in the language of your
 Empty the HeyRufi ID field and save, or deactivate the plugin.
 
 == Changelog ==
+
+= 0.2.2 =
+* German, Russian and Ukrainian translations of the settings page.
+* Hint for websites set up by a web agency: paste the ID and save.
+* English websites open the HeyRufi window in English.
+* Tested with WordPress 7.2.
 
 = 0.2.1 =
 * Plugin Check fixes (nonce check first, script version).

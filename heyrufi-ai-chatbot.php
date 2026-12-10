@@ -3,7 +3,7 @@
  * Plugin Name:       HeyRufi AI Chatbot
  * Plugin URI:        https://heyrufi.app/business
  * Description:       AI assistant for your website: answers customer questions by voice or text and takes complete requests with a confirmed phone number. 30 days free.
- * Version:           0.2.1
+ * Version:           0.2.2
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            HeyRufi
@@ -11,6 +11,7 @@
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       heyrufi-ai-chatbot
+ * Domain Path:       /languages
  */
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -18,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 define( 'RUFI_KI_OPT', 'rufi_ki_assistent_id' );
 define( 'RUFI_KI_HOST', 'https://heyrufi.app' );
 
-define( 'RUFI_KI_VER', '0.2.1' );
+define( 'RUFI_KI_VER', '0.2.2' );
 
 /** Valid HeyRufi ID: UUID */
 function rufi_ki_clean_id( $v ) {
@@ -26,11 +27,16 @@ function rufi_ki_clean_id( $v ) {
 	return preg_match( '/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/', $v ) ? $v : '';
 }
 
-/** Language for the HeyRufi window: the site language (de, ru, uk), otherwise German */
+/** Language for the HeyRufi window: the site language (de, en, ru, uk), otherwise German */
 function rufi_ki_lang( $locale ) {
 	$l = substr( (string) $locale, 0, 2 );
-	return in_array( $l, array( 'de', 'ru', 'uk' ), true ) ? $l : 'de';
+	return in_array( $l, array( 'de', 'en', 'ru', 'uk' ), true ) ? $l : 'de';
 }
+
+/* Bundled translations (German, Russian, Ukrainian) — used until language packs from translate.wordpress.org exist */
+add_action( 'init', function () {
+	load_plugin_textdomain( 'heyrufi-ai-chatbot', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+} );
 
 add_action( 'admin_init', function () {
 	if ( ! current_user_can( 'manage_options' ) ) { return; }
@@ -73,6 +79,7 @@ function rufi_ki_page() {
 			<p class="description"><?php esc_html_e( 'No credit card, switch off any time. You sign in with Google or Telegram and come back here automatically.', 'heyrufi-ai-chatbot' ); ?></p>
 		<?php endif; ?>
 		<hr>
+		<?php if ( ! $id ) : ?><p style="font-size:14px"><strong><?php esc_html_e( 'Got an ID from your web agency? Paste it below and click Save.', 'heyrufi-ai-chatbot' ); ?></strong></p><?php endif; ?>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'rufi_ki' ); ?>
 			<table class="form-table" role="presentation"><tr>

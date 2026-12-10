@@ -1,0 +1,42 @@
+msgid ""
+msgstr "Project-Id-Version: HeyRufi AI Chatbot 0.2.2\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Set up"
+msgstr "Einrichten"
+
+msgid "Connected. HeyRufi now appears at the bottom right of your website."
+msgstr "Verbunden. HeyRufi erscheint jetzt auf Ihrer Website."
+
+msgid "HeyRufi is active"
+msgstr "HeyRufi ist aktiv"
+
+msgid "view your website"
+msgstr "Website ansehen"
+
+msgid "Open your HeyRufi account – requests, conversations, settings"
+msgstr "HeyRufi-Konto öffnen – Anfragen, Gespräche, Einstellungen"
+
+msgid "HeyRufi answers questions on your website by voice or text and takes complete requests with a confirmed phone number. To do this, HeyRufi reads your website – prices and services."
+msgstr "HeyRufi beantwortet Fragen auf Ihrer Website per Stimme oder Text und nimmt vollständige Anfragen mit bestätigter Telefonnummer auf. Dafür liest HeyRufi Ihre Website – Preise und Leistungen."
+
+msgid "Connect HeyRufi – 30 days free"
+msgstr "HeyRufi verbinden – 30 Tage kostenlos"
+
+msgid "No credit card, switch off any time. You sign in with Google or Telegram and come back here automatically."
+msgstr "Ohne Kreditkarte, jederzeit abschaltbar. Sie melden sich mit Google oder Telegram an und kommen automatisch hierher zurück."
+
+msgid "Filled in automatically when you connect. You can also find it in your HeyRufi account in the installation code (data-id). Leave empty to switch HeyRufi off."
+msgstr "Wird beim Verbinden automatisch eingetragen. Sie finden die ID auch in Ihrem HeyRufi-Konto im Einbaucode (data-id). Leer lassen, um HeyRufi auszuschalten."
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Privacy: conversations with HeyRufi are processed by HeyRufi (heyrufi.app). Data processing agreement and a text block for your privacy policy:"
+msgstr "Datenschutz: Gespräche mit HeyRufi werden von HeyRufi (heyrufi.app) verarbeitet. Auftragsverarbeitungsvertrag und Textbaustein für Ihre Datenschutzerklärung:"
+
+msgid "Got an ID from your web agency? Paste it below and click Save."
+msgstr "Sie haben eine ID von Ihrer Webagentur? Unten einfügen und auf „Speichern“ klicken."
+
+msgid "AI assistant for your website: answers customer questions by voice or text and takes complete requests with a confirmed phone number. 30 days free."
+msgstr "KI-Assistent für Ihre Website: beantwortet Kundenfragen per Stimme oder Text und nimmt vollständige Anfragen mit bestätigter Telefonnummer auf. 30 Tage kostenlos."
+

@@ -1,0 +1,42 @@
+msgid ""
+msgstr "Project-Id-Version: HeyRufi AI Chatbot 0.2.2\nLanguage: uk\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Set up"
+msgstr "Налаштувати"
+
+msgid "Connected. HeyRufi now appears at the bottom right of your website."
+msgstr "Підключено. HeyRufi тепер з’являється на вашому сайті."
+
+msgid "HeyRufi is active"
+msgstr "HeyRufi увімкнено"
+
+msgid "view your website"
+msgstr "відкрити сайт"
+
+msgid "Open your HeyRufi account – requests, conversations, settings"
+msgstr "Відкрити кабінет HeyRufi – заявки, розмови, налаштування"
+
+msgid "HeyRufi answers questions on your website by voice or text and takes complete requests with a confirmed phone number. To do this, HeyRufi reads your website – prices and services."
+msgstr "HeyRufi відповідає на запитання на вашому сайті голосом або текстом і приймає повні заявки з підтвердженим номером телефону. Для цього HeyRufi читає ваш сайт – ціни та послуги."
+
+msgid "Connect HeyRufi – 30 days free"
+msgstr "Підключити HeyRufi – 30 днів безкоштовно"
+
+msgid "No credit card, switch off any time. You sign in with Google or Telegram and come back here automatically."
+msgstr "Без банківської картки, вимкнути можна будь-коли. Ви входите через Google або Telegram і автоматично повертаєтеся сюди."
+
+msgid "Filled in automatically when you connect. You can also find it in your HeyRufi account in the installation code (data-id). Leave empty to switch HeyRufi off."
+msgstr "Заповнюється автоматично під час підключення. ID також є в кабінеті HeyRufi в коді встановлення (data-id). Залиште поле порожнім, щоб вимкнути HeyRufi."
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Privacy: conversations with HeyRufi are processed by HeyRufi (heyrufi.app). Data processing agreement and a text block for your privacy policy:"
+msgstr "Конфіденційність: розмови з HeyRufi обробляє HeyRufi (heyrufi.app). Договір про обробку даних і текст для вашої політики конфіденційності:"
+
+msgid "Got an ID from your web agency? Paste it below and click Save."
+msgstr "Маєте ID від вашої веб-агенції? Вставте його нижче й натисніть «Зберегти»."
+
+msgid "AI assistant for your website: answers customer questions by voice or text and takes complete requests with a confirmed phone number. 30 days free."
+msgstr "ШІ-асистент для вашого сайту: відповідає на запитання клієнтів голосом або текстом і приймає повні заявки з підтвердженим номером телефону. 30 днів безкоштовно."
+
